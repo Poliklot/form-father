@@ -2,6 +2,15 @@
 
 All notable changes to this project are documented here.
 
+## [0.8.19](https://github.com/Poliklot/form-father/compare/form-father-v0.8.18...form-father-v0.8.19) (2026-12-23)
+
+
+### Bug Fixes
+
+* **deps-dev:** bump the development-dependencies group across 1 directory with 9 updates ([#106](https://github.com/Poliklot/form-father/issues/106)) ([524da0f](https://github.com/Poliklot/form-father/commit/524da0fd4277b8385370c8952b027ae4a3254766))
+* **deps:** bump cross-spawn from 7.0.6 to 7.1.2 ([#102](https://github.com/Poliklot/form-father/issues/102)) ([a238d2c](https://github.com/Poliklot/form-father/commit/a238d2c5575d667360897e7d270cec9e4dd66ff0))
+* **deps:** bump terser from 5.51.2 to 5.51.4 ([#104](https://github.com/Poliklot/form-father/issues/104)) ([aa126ea](https://github.com/Poliklot/form-father/commit/aa126ea03469e850c36e24b50ad6e2965f6991dd))
+
 ## [0.8.18](https://github.com/Poliklot/form-father/compare/form-father-v0.8.17...form-father-v0.8.18) (2026-11-23)
 
 
