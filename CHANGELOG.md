@@ -2,6 +2,13 @@
 
 All notable changes to this project are documented here.
 
+## [0.8.20](https://github.com/Poliklot/form-father/compare/form-father-v0.8.19...form-father-v0.8.20) (2026-12-23)
+
+
+### Bug Fixes
+
+* **deps-dev:** исправлены зависимости тестов ([#108](https://github.com/Poliklot/form-father/issues/108)) ([a391a78](https://github.com/Poliklot/form-father/commit/a391a78e1c5efa69e33ef383957389e800fae7ed))
+
 ## [0.8.19](https://github.com/Poliklot/form-father/compare/form-father-v0.8.18...form-father-v0.8.19) (2026-12-23)
 
 
