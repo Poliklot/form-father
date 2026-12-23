@@ -68,6 +68,7 @@
 	"sideEffects": false,
 	"devDependencies": {
 		"@babel/preset-env": "^7.26.0",
+		"@jest/environment-jsdom-abstract": "^30.5.2",
 		"@rollup/plugin-babel": "^7.1.0",
 		"@rollup/plugin-commonjs": "^29.0.3",
 		"@rollup/plugin-json": "^6.1.0",
@@ -78,7 +79,6 @@
 		"concurrently": "^10.0.5",
 		"esbuild": "^0.28.2",
 		"jest": "^30.5.2",
-		"jest-environment-jsdom": "^30.5.2",
 		"jsdom": "^31.0.1",
 		"postcss-preset-env": "^11.5.4",
 		"prettier-plugin-jsdoc": "^1.8.1",
@@ -96,18 +96,19 @@
 	"overrides": {
 		"js-yaml": "4.3.2",
 		"@jest/reporters": {
-			"glob": "14.0.2"
+			"glob": "14.0.6"
 		},
 		"jest-config": {
-			"glob": "14.0.2"
+			"glob": "14.0.6"
 		},
 		"jest-runtime": {
-			"glob": "14.0.2"
+			"glob": "14.0.6"
 		},
+		"minimatch@>=11.0.6 <11.0.10": "11.0.10",
 		"test-exclude": {
 			".": "8.0.0",
-			"glob": "14.0.2",
-			"minimatch": "11.0.8"
+			"glob": "14.0.6",
+			"minimatch": "11.0.10"
 		}
 	}
 }
